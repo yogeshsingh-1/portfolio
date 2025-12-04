@@ -1,0 +1,80 @@
+.home {
+  background-color: #000;
+  width: 100vw;
+  min-height: 100vh;
+  color: #fff;
+  display: flex;
+}
+.home .content {
+  width: 50vw;
+  min-height: 100vh;
+  /* background-color: palegreen; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 35px;
+  gap: 5px;
+}
+.content p {
+  color: goldenrod;
+  font-size: 14.8px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+}
+.content p::after {
+  content: " TM";
+  font-size: 10px;
+  font-weight: 900;
+}
+.content h1 {
+  color: white;
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: 14px;
+
+}
+.content h1 span {
+  color: goldenrod;
+}
+.content h3 {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  word-spacing: 2px;
+}
+.content .btn {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.content .btn .btn1 {
+  padding: 15px 30px;
+  background-color: goldenrod;
+  color: black;
+  border: none;
+  border-radius: 30px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 500;
+}
+.content .btn .btn2 {
+  padding: 15px 30px;
+  font-size: 12px;
+  font-weight: 500;
+   text-transform: uppercase;
+  border: 1px solid goldenrod;
+  color: white;
+  background-color: transparent;
+  border-radius: 30px;
+}
+.home .image {
+  /* border-left: 1px solid goldenrod; */
+  width: 50vw;
+  min-height: 100vh;
+  background-position: left;
+  background-color: #000;
+  background-repeat: no-repeat;
+  background-size: 70% 100%;
+  background-image: url(https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fG1hbnxlbnwwfHwwfHx8MA%3D%3D);
+  /* background-color: yellow; */
+}

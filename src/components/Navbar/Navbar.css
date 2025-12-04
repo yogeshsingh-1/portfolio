@@ -1,0 +1,30 @@
+.nav {
+  height: 4rem;
+  width: 100vw;
+  /* background-color: #111; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 7rem 0 4rem;
+  color: white;
+  position: absolute;
+}
+.nav .logo {
+  font-size: 2vw;
+  font-weight: 800;
+}
+.nav .nav-item {
+  /* background-color: gray; */
+  display: flex;
+  gap: 2.5rem;
+}
+.nav .nav-item a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+}
+.nav .nav-item a:hover {
+  color: goldenrod;
+  border-bottom: 1px solid goldenrod;
+}
